@@ -26,6 +26,14 @@ Get your discord token and add it to the `token` in `config.py` file.  (_paste i
 ```py
 token = "xxxxxxxxxxxxxxxxxxxxxxxxx"
 ```
+
+You can also open `main.py` to change your status and custom status:
+
+```py
+STATUS = "online"       # online / idle / dnd
+CUSTOM_STATUS = "Hey!"  # set to "" to disable the custom status
+USE_EMOJI = False
+```
 ---
 ### 📍 DO NOT GIVE YOUR TOKEN TO OTHERS !!!
 #### _Giving your token to someone else will give them the ability to log into your account without the password or 2FA._
@@ -44,12 +52,13 @@ token = "xxxxxxxxxxxxxxxxxxxxxxxxx"
 ## Usage 🍕
 ### Then run the code: WoWoWo!!! 🍻
 ```
- $ python online.py
+ $ python main.py
 ```
 If you did all the steps correctly, you should see the following message on the console.
 
 ````
-Logged in as <you user name>
+Logged in as <your username> (<your user id>)!
+Connected to Discord gateway.
 ````
 ---
 
